@@ -177,7 +177,7 @@
           onclick: function () { view = i; render(); }
         }, [
           h('b', { text: TIER[puzzle[i].diff] }),
-          h('span', { class: 'mark', text: r.r ? EMOJI[r.r] : '⚖️' })
+          h('span', { class: 'mark' + (r.r ? ' ' + r.r : ''), 'aria-hidden': 'true' })
         ]);
         pipsEl.appendChild(pip);
       })(i);
@@ -186,7 +186,7 @@
       pipsEl.appendChild(h('button', {
         class: 'pip' + (view === 3 ? ' active' : ''),
         onclick: function () { view = 3; render(); }
-      }, [h('b', { text: 'Results' }), h('span', { class: 'mark', text: total() + '/9' })]));
+      }, [h('b', { text: 'Results' }), h('span', { class: 'mark txt', text: total() + '/9' })]));
     }
   }
 
