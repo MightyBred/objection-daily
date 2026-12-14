@@ -173,6 +173,7 @@
         var r = state.rounds[i];
         var pip = h('button', {
           class: 'pip' + (view === i ? ' active' : ''),
+          'aria-current': view === i ? 'true' : null,
           'aria-label': 'Case ' + (i + 1) + ', ' + TIER[puzzle[i].diff],
           onclick: function () { view = i; render(); }
         }, [
@@ -209,9 +210,10 @@
       var isLast = idx === rd.g.length - 1;
       if (rd.r && isLast && (key === c.answer || key === c.alt)) return; // handled by result block
       var tries = 2 - rd.g.length;
+      var said = key === 'none' ? 'You stayed seated. ' : 'You said ' + OBJ[key].label.toLowerCase() + '. ';
       var block = h('div', { class: 'fb bad' }, [
         h('h3', { text: 'Overruled.' }),
-        h('p', { text: 'You said ' + OBJ[key].label.toLowerCase() + '. ' + missText(c, key) })
+        h('p', { text: said + missText(c, key) })
       ]);
       if (!rd.r && isLast && tries > 0) {
         block.appendChild(h('p', { text: 'You have one more try.' }));
@@ -221,12 +223,15 @@
 
     if (rd.r) {
       var cls, head, lead;
+      var best = c.answer === 'none'
+        ? 'There was nothing to object to.'
+        : 'The best ground was ' + OBJ[c.answer].label.toLowerCase() + '.';
       if (rd.r === 'g') {
-        cls = 'good'; head = 'Sustained!';
-        lead = 'First try. The best ground was ' + answerLabel(c) + '.';
+        cls = 'good'; head = c.answer === 'none' ? 'Correct!' : 'Sustained!';
+        lead = 'First try. ' + best;
       } else if (rd.r === 'y') {
-        cls = 'good'; head = 'Sustained!';
-        lead = 'On your second try. The best ground was ' + answerLabel(c) + '.';
+        cls = 'good'; head = c.answer === 'none' ? 'Correct!' : 'Sustained!';
+        lead = 'On your second try. ' + best;
       } else if (rd.r === 'o') {
         cls = 'part'; head = 'Sustained, but on a weaker ground.';
         lead = 'Partial credit. The strongest ground was ' + answerLabel(c) + '.';
@@ -391,6 +396,13 @@
       : 'Next rulings in ' + pad(Math.floor(s / 3600)) + ':' + pad(Math.floor(s / 60) % 60) + ':' + pad(s % 60);
   }
   setInterval(tick, 1000);
+
+  // If the tab was left open past midnight, load the new day's puzzle.
+  document.addEventListener('visibilitychange', function () {
+    if (document.visibilityState === 'visible' && !DAY.practice && dayInfo().n !== DAY.n) {
+      location.reload();
+    }
+  });
 
   /* ---------- dialogs ---------- */
 
