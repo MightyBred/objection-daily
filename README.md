@@ -38,7 +38,7 @@ All content lives in `data/cases.js`. Each case looks like this:
 
 ```js
 {
-  id: 'm13',          // unique
+  id: 'm26',          // unique
   diff: 1,            // 0 easy, 1 medium, 2 hard
   setting: 'State v. Doe, a burglary trial. The prosecutor is questioning a neighbor.',
   lines: [['Q', 'What did you see?'], ['A', 'A man told me he saw it.']],

@@ -196,6 +196,174 @@ window.CASES = [
     cite: 'FRE 901(a)'
   },
 
+  {
+    id: 'e11', diff: 0,
+    setting: 'Brooks v. FreshMart, a food-safety suit. The plaintiff\'s lawyer is questioning a shopper.',
+    lines: [
+      ['Q', 'Did the store sell expired meat?'],
+      ['A', 'Yes. My friend Dana told me she bought a rotten chicken there last month.']
+    ],
+    answer: 'hearsay', alt: 'personal',
+    why: "Dana is not testifying. Her statement is repeated to prove the store sold bad meat, which is hearsay. The shopper also did not see it herself, so a personal-knowledge objection would work too.",
+    cite: 'FRE 801(c), 802'
+  },
+  {
+    id: 'e12', diff: 0,
+    setting: 'State v. Cole, an assault trial. The prosecutor is questioning the alleged victim on direct examination.',
+    lines: [
+      ['Q', "And you felt scared for your life, didn't you?"]
+    ],
+    answer: 'leading',
+    why: "On direct, the lawyer cannot suggest the answer. The question should be open, such as 'How did you feel?'",
+    cite: 'FRE 611(c)'
+  },
+  {
+    id: 'e13', diff: 0,
+    setting: "Pruitt v. Zenith Air, a lost-luggage suit. The plaintiff's lawyer is questioning the airline's baggage manager.",
+    lines: [
+      ['Q', 'What is your favorite sports team?']
+    ],
+    answer: 'relevance',
+    why: "The manager's favorite team has nothing to do with whether the airline lost the luggage.",
+    cite: 'FRE 401-402'
+  },
+  {
+    id: 'e14', diff: 0,
+    setting: 'State v. Yates, a hit-and-run trial. The witness was in her basement and only heard a crash.',
+    lines: [
+      ['Q', 'What color was the car that drove away?'],
+      ['A', "I didn't see it, but it was probably red."]
+    ],
+    answer: 'personal',
+    why: "She admits she did not see the car. A witness may testify only to what she perceived, not to what she guesses.",
+    cite: 'FRE 602'
+  },
+  {
+    id: 'e15', diff: 0,
+    setting: "Moss v. Arden Corp., a contract dispute. The defense lawyer is cross-examining the plaintiff's manager.",
+    lines: [
+      ['Q', 'What time did the meeting start?'],
+      ['A', 'Nine o\'clock.'],
+      ['Q', 'Nine o\'clock, you said?'],
+      ['A', 'Yes, nine.'],
+      ['Q', 'Again, what time did the meeting start?']
+    ],
+    answer: 'asked',
+    why: "The witness has twice given the same answer. A third round only wastes time and pressures the witness.",
+    cite: 'FRE 611(a)'
+  },
+  {
+    id: 'e16', diff: 0,
+    setting: 'State v. Pace, a drunk-driving trial. The prosecutor is questioning the arresting officer.',
+    lines: [
+      ['Q', 'Where were you patrolling, and what time did you start your shift, and who was your partner?']
+    ],
+    answer: 'compound',
+    why: "That is three questions in one. The witness cannot answer them all at once, and the record becomes confusing.",
+    cite: 'FRE 611(a)'
+  },
+  {
+    id: 'e17', diff: 0,
+    setting: "State v. Ng, a theft trial. The prosecutor is questioning Ng's neighbor. The defense has not offered any character evidence.",
+    lines: [
+      ['Q', 'Isn\'t Mr. Ng generally a dishonest person?']
+    ],
+    answer: 'character',
+    why: "The prosecution cannot attack the defendant's character to suggest he stole this time, unless the defendant opens that door first.",
+    cite: 'FRE 404(a)(1)'
+  },
+  {
+    id: 'e18', diff: 0,
+    setting: "Marsh v. Lakeview Clinic, a malpractice suit. The plaintiff's lawyer is questioning the patient's husband, who is not a doctor and was not in the operating room.",
+    lines: [
+      ['Q', "Did the surgeon's technique fall below the accepted standard of care?"],
+      ['A', 'Yes. It was clearly negligent.']
+    ],
+    answer: 'opinion',
+    why: "Judging a surgeon's technique against the standard of care takes medical expertise. A layperson cannot give that opinion.",
+    cite: 'FRE 701-702'
+  },
+  {
+    id: 'e19', diff: 0,
+    setting: 'State v. Pratt, a burglary trial. No witness has testified about any security camera.',
+    lines: [
+      ['C', 'The State offers Exhibit 2, a video from a security camera, into evidence.']
+    ],
+    answer: 'foundation',
+    why: "Someone must first testify where the video came from and that it accurately shows what it claims. Nobody has done so.",
+    cite: 'FRE 901(a)'
+  },
+  {
+    id: 'e20', diff: 0,
+    setting: "Reyes v. Cityline Bus, an injury suit. The plaintiff's lawyer is questioning Reyes's daughter, who was not at any medical appointment.",
+    lines: [
+      ['Q', 'What do you know about her knee?'],
+      ['A', 'My mom told me the doctor said the knee is permanently damaged.']
+    ],
+    answer: 'hearsay', alt: 'personal',
+    why: "The daughter is repeating her mother's account of what the doctor said, and it is offered to prove the knee is permanently damaged. That is hearsay, and the daughter has no personal knowledge of the diagnosis.",
+    cite: 'FRE 801(c), 802, 805'
+  },
+  {
+    id: 'e21', diff: 0,
+    setting: "State v. Lee, a fraud trial. The prosecutor begins direct examination of the bank's first witness.",
+    lines: [
+      ['Q', 'Please state your name and occupation for the record.']
+    ],
+    answer: 'none',
+    why: "Background questions at the start of a witness's testimony are proper. Stay seated.",
+    cite: 'FRE 611, 401',
+    traps: {
+      relevance: "Basic background about who the witness is helps the jury weigh the testimony. Judges allow it."
+    }
+  },
+  {
+    id: 'e22', diff: 0,
+    setting: 'State v. Ortiz, an assault trial. The prosecutor is questioning a neighbor who watched a fight from her window.',
+    lines: [
+      ['Q', 'What did you see?'],
+      ['A', 'I saw two men shoving each other, and then the shorter one swung first.']
+    ],
+    answer: 'none',
+    why: "The question is open, not leading, and the witness describes what she saw herself. Nothing here is objectionable.",
+    cite: 'FRE 602, 611(c)',
+    traps: {
+      personal: "She watched it from her window, so she has personal knowledge.",
+      leading: "The question is open-ended. It does not suggest an answer."
+    }
+  },
+  {
+    id: 'e23', diff: 0,
+    setting: 'State v. Kemp, a burglary trial. The prosecutor is questioning a neighbor who never spoke to Kemp.',
+    lines: [
+      ['Q', 'What was the defendant thinking when he walked up to the house?'],
+      ['A', 'Probably that nobody was home and he could get away with it.']
+    ],
+    answer: 'personal',
+    why: "A witness cannot read another person's mind. She may describe what she saw Kemp do, not guess what he was thinking.",
+    cite: 'FRE 602'
+  },
+  {
+    id: 'e24', diff: 0,
+    setting: "State v. Wynn, an assault trial. The prosecutor is cross-examining the defendant's friend.",
+    lines: [
+      ['Q', 'Oh, please. Who are you kidding with this story?']
+    ],
+    answer: 'argumentative',
+    why: "This is a sneer, not a question. It argues with the witness and asks for no fact.",
+    cite: 'FRE 611(a)'
+  },
+  {
+    id: 'e25', diff: 0,
+    setting: 'State v. Haas, a robbery trial. The prosecutor is questioning an eyewitness on direct examination.',
+    lines: [
+      ['Q', 'The man wore a red scarf, correct?']
+    ],
+    answer: 'leading',
+    why: "The lawyer is supplying the detail. On direct the question should be open: 'What was he wearing?'",
+    cite: 'FRE 611(c)'
+  },
+
   /* ----------------------------- MEDIUM ----------------------------- */
   {
     id: 'm01', diff: 1,
@@ -347,6 +515,167 @@ window.CASES = [
     cite: 'FRE 404(b)(1)',
     traps: {
       relevance: "Past thefts feel relevant to a theft charge, but that is exactly the propensity inference the rules forbid."
+    }
+  },
+
+  {
+    id: 'm13', diff: 1,
+    setting: "Nolan v. Orbit Software, a data-breach suit. Orbit is the defendant. The plaintiff's lawyer is questioning Nolan about a conversation with Orbit's sales manager, who was an Orbit employee speaking about his job.",
+    lines: [
+      ['Q', "What did Orbit's sales manager tell you about the software's security?"],
+      ['A', "He said, 'Our system has never been breached.'"]
+    ],
+    answer: 'none',
+    why: "A statement by the opposing party's employee, made during the employment on a matter within the scope of the job, is not hearsay when offered against that party.",
+    cite: 'FRE 801(d)(2)(D)',
+    traps: {
+      hearsay: "It is an out-of-court statement, but the rules treat an opposing party's employee's job-related statements as non-hearsay when offered against that party."
+    }
+  },
+  {
+    id: 'm14', diff: 1,
+    setting: 'State v. Garza, a drunk-driving trial. The prosecutor is questioning the bartender who served Garza.',
+    lines: [
+      ['Q', 'Did the defendant appear intoxicated to you?'],
+      ['A', 'Yes. He was slurring, swaying, and I could smell alcohol on him.']
+    ],
+    answer: 'none',
+    why: "Ordinary witnesses may give opinions about intoxication based on what they saw, heard, and smelled. No expertise is needed.",
+    cite: 'FRE 701',
+    traps: {
+      opinion: "Seeing whether someone is drunk is a classic permitted lay opinion, grounded in the witness's own perceptions."
+    }
+  },
+  {
+    id: 'm15', diff: 1,
+    setting: "Pruitt v. Cole, a dog-bite suit. The plaintiff's lawyer is questioning the plaintiff about a text from a neighbor who is not testifying.",
+    lines: [
+      ['Q', "What did the neighbor's text say?"],
+      ['A', "She wrote that Cole's dog had bitten two other kids last summer."]
+    ],
+    answer: 'hearsay', alt: 'personal',
+    why: "The text is an out-of-court statement offered to prove the dog had bitten before. The neighbor should testify, and the plaintiff has no personal knowledge of those earlier bites.",
+    cite: 'FRE 801(c), 802'
+  },
+  {
+    id: 'm16', diff: 1,
+    setting: 'State v. Mills, a drug-possession trial. The prosecutor is questioning Officer Banks, who collected the substance but ran no tests. The lab analyst is not testifying.',
+    lines: [
+      ['Q', 'What did the lab report conclude about the substance?'],
+      ['A', 'The report says it was cocaine.']
+    ],
+    answer: 'hearsay', alt: 'foundation',
+    why: "The report is an out-of-court statement by an analyst who is not in court, offered to prove the substance was cocaine. The officer cannot vouch for the testing, so the State needs the analyst or a recognized exception.",
+    cite: 'FRE 801(c), 802'
+  },
+  {
+    id: 'm17', diff: 1,
+    setting: 'State v. Tate, a stabbing trial. After cross-examination, the prosecutor conducts redirect of the eyewitness.',
+    lines: [
+      ['Q', 'So he was definitely holding the knife in his right hand, correct?']
+    ],
+    answer: 'leading',
+    why: "Redirect is part of the calling party's examination, so the leading rule still applies. The lawyer should ask 'Which hand held the knife?'",
+    cite: 'FRE 611(c)'
+  },
+  {
+    id: 'm18', diff: 1,
+    setting: "State v. Brooks, a burglary trial. The prosecutor is cross-examining Brooks's alibi witness.",
+    lines: [
+      ['Q', "Isn't it true you left work at five, stopped for gas, and then went straight to Brooks's house?"]
+    ],
+    answer: 'compound',
+    why: "Leading is fine on cross, but this stacks three assertions into one question. The witness cannot answer yes or no cleanly.",
+    cite: 'FRE 611(a)',
+    traps: {
+      leading: "Leading questions are allowed on cross. The real problem is that three assertions are packed into one."
+    }
+  },
+  {
+    id: 'm19', diff: 1,
+    setting: 'State v. Greer, an assault trial over a parking-lot fight. The defense is cross-examining the victim, who owns a software company.',
+    lines: [
+      ['Q', 'About how much money does your company make each year?']
+    ],
+    answer: 'relevance',
+    why: "The victim's company revenue does not make any fact about the fight more or less likely.",
+    cite: 'FRE 401-402'
+  },
+  {
+    id: 'm20', diff: 1,
+    setting: 'Quinn v. Harlan, a car accident case. The witness was inside a store and only heard the crash. She never saw the cars.',
+    lines: [
+      ['Q', 'How fast was the blue sedan going when it entered the intersection?'],
+      ['A', 'Very fast. Probably seventy.']
+    ],
+    answer: 'personal',
+    why: "She did not see the car, so her speed estimate is a guess. A witness may estimate speed only from what she watched.",
+    cite: 'FRE 602, 701',
+    traps: {
+      opinion: "Estimating speed is a permitted lay opinion when the witness watched the car. She did not, so the problem is that she has nothing to base it on."
+    }
+  },
+  {
+    id: 'm21', diff: 1,
+    setting: "Ortiz v. Strider Motors, a defective-brakes suit. The plaintiff's lawyer is questioning a customer who is not an engineer or mechanic.",
+    lines: [
+      ['Q', 'Was the brake failure caused by a design defect?'],
+      ['A', 'Yes. The design was clearly defective.']
+    ],
+    answer: 'opinion',
+    why: "Whether a brake system was defectively designed takes technical expertise. A customer can describe what happened when she braked, not diagnose the engineering.",
+    cite: 'FRE 701(c), 702'
+  },
+  {
+    id: 'm22', diff: 1,
+    setting: 'Walsh v. Gray, a car accident case over who was speeding. The plaintiff\'s lawyer is cross-examining Gray.',
+    lines: [
+      ['Q', "You've gotten three speeding tickets before, haven't you?"]
+    ],
+    answer: 'character', alt: 'relevance',
+    why: "Past tickets are offered to show Gray is a habitual speeder and so probably sped this time. That is propensity reasoning, which the rules forbid.",
+    cite: 'FRE 404(b)(1), 401'
+  },
+  {
+    id: 'm23', diff: 1,
+    setting: 'Rowan v. City of Milton, a pothole injury case. The plaintiff\'s lawyer is questioning a witness who took a photo of the road.',
+    lines: [
+      ['Q', 'Is Exhibit 3 a fair and accurate picture of Elm Street as it looked that afternoon?'],
+      ['A', 'Yes. I took it myself about an hour after the fall.'],
+      ['C', 'Plaintiff offers Exhibit 3.']
+    ],
+    answer: 'none',
+    why: "The photographer identified the photo and said it accurately shows the scene. That is all the foundation a photograph needs.",
+    cite: 'FRE 901(b)(1)',
+    traps: {
+      foundation: "The foundation is there: the person who took the photo said it fairly and accurately shows the scene."
+    }
+  },
+  {
+    id: 'm24', diff: 1,
+    setting: "State v. Lyle, a robbery trial. The defense is cross-examining the prosecution's eyewitness, who testified the getaway car was black.",
+    lines: [
+      ['Q', 'Didn\'t you tell Officer Ray at the scene that the car was blue?'],
+      ['A', 'I might have.']
+    ],
+    answer: 'none',
+    why: "A prior inconsistent statement may be used on cross to test the witness's credibility. It is offered to show she changed her story, not to prove the car was blue.",
+    cite: 'FRE 611(b), 613',
+    traps: {
+      hearsay: "Used to impeach, a prior statement is not offered for its truth. It shows the witness said something different before."
+    }
+  },
+  {
+    id: 'm25', diff: 1,
+    setting: "Doyle v. SkyTrek Airways, a negligence suit. The defense is cross-examining the plaintiff's ground-crew witness.",
+    lines: [
+      ['Q', 'Let me get this straight. You stood ten feet away and somehow saw nothing at all?']
+    ],
+    answer: 'argumentative',
+    why: "The lawyer is voicing disbelief to score a point with the jury. Cross may challenge a witness, but the question must seek a fact.",
+    cite: 'FRE 611(a)',
+    traps: {
+      leading: "Leading questions are allowed on cross. The problem is the sarcastic, argumentative tone."
     }
   },
 
@@ -545,5 +874,141 @@ window.CASES = [
     answer: 'leading',
     why: "The question tells the clerk exactly what to say on the central disputed fact, including the identification. On direct, the lawyer must ask open questions such as 'What happened next?'",
     cite: 'FRE 611(c)'
+  },
+  {
+    id: 'h16', diff: 2,
+    setting: "State v. Rowe, a murder trial. Rowe claims self-defense. The defense is questioning a longtime acquaintance of the victim, Mr. Kane.",
+    lines: [
+      ['Q', 'In your opinion, was Mr. Kane a violent person?'],
+      ['A', 'Yes. He had a fierce temper and was always picking fights.']
+    ],
+    answer: 'none',
+    why: "A defendant may offer evidence of a pertinent trait of the victim, and opinion or reputation testimony is the permitted form. A violent streak bears directly on a self-defense claim. This opens the door for the prosecution to respond.",
+    cite: 'FRE 404(a)(2)(B), 405(a)',
+    traps: {
+      character: "Character evidence is usually barred, but a defendant may offer a pertinent trait of the victim, such as violence in a self-defense case.",
+      personal: "Opinion testimony about a person's character is allowed when the witness knows the person well."
+    }
+  },
+  {
+    id: 'h17', diff: 2,
+    setting: 'State v. Lund, a homicide trial. Ms. Hart died of her stab wounds an hour later. The prosecutor is questioning the paramedic who treated her at the scene. Hart believed she was dying.',
+    lines: [
+      ['Q', 'What did Ms. Hart say before she lost consciousness?'],
+      ['A', "She whispered, 'Tom stabbed me. I'm not going to make it.'"]
+    ],
+    answer: 'none',
+    why: "In a homicide prosecution, a statement made by the victim while believing death was imminent, about the cause or circumstances of the death, is an exception to the hearsay rule. Hart has since died, so she is unavailable.",
+    cite: 'FRE 804(b)(2)',
+    traps: {
+      hearsay: "It is hearsay in form, but a dying declaration made in a homicide case is a recognized exception."
+    }
+  },
+  {
+    id: 'h18', diff: 2,
+    setting: "Park v. Meridian Transit, a bus crash case. The bystander who shouted at the scene did not testify at trial. Park's lawyer is questioning an investigator who tracked him down three days later.",
+    lines: [
+      ['Q', 'What did the man on the corner tell you when you found him on Friday?'],
+      ['A', "He said, 'The bus ran the light.'"]
+    ],
+    answer: 'hearsay',
+    why: "The statement was made calmly three days after the crash and is offered to prove the bus ran the light. The excited-utterance and present-sense exceptions need the statement to come during or right after the event.",
+    cite: 'FRE 801(c), 802',
+    traps: {
+      none: "A statement shouted at the moment of the crash can qualify as an excited utterance. One made calmly days later cannot."
+    }
+  },
+  {
+    id: 'h19', diff: 2,
+    setting: "State v. Roe, a drug-conspiracy trial. The judge has found it more likely than not that Roe and Shaw were in a conspiracy. The prosecutor is questioning an informant about something Shaw said at the warehouse while the deal was being planned.",
+    lines: [
+      ['Q', 'What did Mr. Shaw tell you at the warehouse?'],
+      ['A', "He said, 'Roe and I will split the cash after the delivery.'"]
+    ],
+    answer: 'none',
+    why: "A statement by a co-conspirator, made during and in furtherance of the conspiracy, is not hearsay when offered against another member. The judge has already made the required finding.",
+    cite: 'FRE 801(d)(2)(E)',
+    traps: {
+      hearsay: "Shaw is not on the stand, but a co-conspirator's statement made during and to further the conspiracy is defined as non-hearsay when offered against another conspirator."
+    }
+  },
+  {
+    id: 'h20', diff: 2,
+    setting: 'State v. Cortez, a threats trial. A detective testified that he received an audio file from an anonymous source. Nobody has identified who is speaking or whether the file is complete and unaltered.',
+    lines: [
+      ['C', 'The State offers Exhibit 10, an audio recording, and asks to play it for the jury.']
+    ],
+    answer: 'foundation',
+    why: "Before a recording is played, someone must show it is what the State claims: who is speaking and that it accurately reflects the conversation. An anonymous source and unidentified voices leave that unproven.",
+    cite: 'FRE 901(a), 901(b)(5)',
+    traps: {
+      hearsay: "Hearsay may matter once the recording is authenticated. The first problem is that no one has shown who is speaking or that the file is genuine."
+    }
+  },
+  {
+    id: 'h21', diff: 2,
+    setting: "State v. Dix, a robbery trial. The prosecutor is questioning the eyewitness, Ms. Reed, on direct. The defense has not yet challenged her credibility.",
+    lines: [
+      ['Q', 'Right after the robbery, did you tell your sister who did it?'],
+      ['A', 'Yes. I told her it was Dix.']
+    ],
+    answer: 'hearsay',
+    why: "Reed's own earlier statement, repeated to prove it was Dix, is hearsay. An earlier consistent statement is non-hearsay only after the other side attacks her credibility in a particular way, and that has not happened yet.",
+    cite: 'FRE 801(c), 801(d)(1)(B)',
+    traps: {
+      none: "A witness's earlier statement is not automatically admissible. The rule for prior consistent statements applies only after the opposing side attacks the witness, for example by suggesting she recently made up her story."
+    }
+  },
+  {
+    id: 'h22', diff: 2,
+    setting: 'State v. Marsh, an assault trial. The witness watched the fight from a hundred feet away and could not hear what was said.',
+    lines: [
+      ['Q', 'What did the defendant intend when he swung the bat?'],
+      ['A', 'To kill him.']
+    ],
+    answer: 'personal',
+    why: "From a hundred feet away, the witness can describe what she saw. Declaring what the defendant secretly intended is a guess about his mind.",
+    cite: 'FRE 602',
+    traps: {
+      opinion: "Lay witnesses may give opinions grounded in what they perceived. Here the witness could not perceive intent, so she is speculating."
+    }
+  },
+  {
+    id: 'h23', diff: 2,
+    setting: "Park v. Larch Apartments, a suit over a fall on a broken railing. The plaintiff must prove the landlord knew the railing was loose. The plaintiff's lawyer is questioning the landlord.",
+    lines: [
+      ['Q', 'Did you receive complaints about the railing?'],
+      ['A', 'Yes. Three tenants told me the railing was loose.']
+    ],
+    answer: 'none',
+    why: "The tenants' statements are not offered to prove the railing was loose. They are offered to show the landlord was told, which goes to notice. A statement offered for its effect on the listener is not hearsay.",
+    cite: 'FRE 801(c)(2)',
+    traps: {
+      hearsay: "The statements would be hearsay if offered to prove the railing was actually loose. Here they show what the landlord knew, which is what the claim turns on."
+    }
+  },
+  {
+    id: 'h24', diff: 2,
+    setting: "State v. Roe, a drug-conspiracy trial. After his arrest, Shaw told police the following. The conspiracy had ended, and Shaw is not testifying. The prosecutor is questioning the detective who took Shaw's statement.",
+    lines: [
+      ['Q', 'What did Mr. Shaw tell you at the station?'],
+      ['A', "He said, 'Roe planned all of it. I only drove the car.'"]
+    ],
+    answer: 'hearsay',
+    why: "A co-conspirator's statement counts as non-hearsay only if made during and in furtherance of the conspiracy. An after-arrest statement shifting blame to Roe does neither.",
+    cite: 'FRE 801(c), 801(d)(2)(E), 802',
+    traps: {
+      none: "Co-conspirator statements are admissible only when made during and to advance the conspiracy. After arrest, Shaw was trying to protect himself, not further the plan."
+    }
+  },
+  {
+    id: 'h25', diff: 2,
+    setting: 'State v. Boone, a fraud trial. The prosecutor is cross-examining Boone, the defendant, who testified in his own defense.',
+    lines: [
+      ['Q', "You've been divorced twice, haven't you?"]
+    ],
+    answer: 'relevance', alt: 'prejudice',
+    why: "Boone's marital history has nothing to do with the fraud charge or his truthfulness. Its only effect is to paint him in a bad light, so an unfair-prejudice objection would also work.",
+    cite: 'FRE 401-402, 403'
   }
 ];
