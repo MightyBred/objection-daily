@@ -2,17 +2,9 @@
 
 **Play it: https://mightybred.github.io/objection-daily/**
 
-A daily courtroom game. Every day you get three short trial exchanges (easy, medium, hard) and have two tries each to make the right evidence objection. Miss, and the judge explains why. Finish all three to get a score, a rank, and a shareable emoji grid.
+Daily courtroom game. Three short trial exchanges (easy, medium, hard) and two tries to make the right ojections.
 
 Built with plain HTML, CSS and JavaScript. No build step, no backend, no dependencies.
-
-## How it plays
-
-- Read the exchange and choose the best objection, or choose **No valid objection** when the testimony is proper.
-- Two tries per case. A wrong pick gets an "Overruled" explanation.
-- Scoring: 🟩 first try = 3, 🟨 second try = 2, 🟧 a valid but weaker objection = 1, 🟥 miss = 0. Perfect day = 9.
-- Same three cases for everyone on a given day, rolling over at local midnight.
-- Streaks and stats are stored in your browser's `localStorage`.
 
 The rules are the U.S. Federal Rules of Evidence. Mock trial leagues and states modify them, so check your own rules. All scenarios are fictional and this is a learning game, not legal advice.
 
