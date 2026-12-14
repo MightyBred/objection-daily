@@ -1,5 +1,7 @@
 # Objection!
 
+**Play it: https://mightybred.github.io/objection-daily/**
+
 A daily courtroom game. Every day you get three short trial exchanges (easy, medium, hard) and have two tries each to make the right evidence objection. Miss, and the judge explains why. Finish all three to get a score, a rank, and a shareable emoji grid.
 
 Built with plain HTML, CSS and JavaScript. No build step, no backend, no dependencies.
