@@ -2,7 +2,7 @@
 
 **Play it: https://mightybred.github.io/objection-daily/**
 
-Daily courtroom game. Three short trial exchanges (easy, medium, hard) and two tries to make the right ojections.
+Daily courtroom game. Three short trial exchanges (easy, medium, hard) and two tries to make the right objections. 300 cases, 100 at each difficulty.
 
 Built with plain HTML, CSS and JavaScript. No build step, no backend, no dependencies.
 
@@ -50,7 +50,7 @@ Then check your work:
 node scripts/validate.js
 ```
 
-Each tier cycles through its cases in a fixed shuffled order, so more cases means a longer stretch before repeats. The launch date (day 1) is set by `EPOCH` at the top of `app.js`.
+Each tier cycles through its cases in a fixed shuffled order, so more cases means a longer stretch before repeats. Adding cases reshuffles later days. The launch date (day 1) is set by `EPOCH` at the top of `app.js`.
 
 ## Contributing
 

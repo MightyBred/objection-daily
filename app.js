@@ -83,12 +83,23 @@
     return { n: Math.floor((local - EPOCH) / 864e5) + 1, practice: false };
   }
 
+  // Days 1-4 ran on the first 25 cases of each tier. Those days stay as they
+  // were, and from day 5 every case not yet seen comes before any repeat.
+  var FIRST_SET = 25;
+  var EXPANDED_DAY = 5;
+
+  function mod(a, b) { return ((a % b) + b) % b; }
+
   function puzzleFor(n) {
     return [0, 1, 2].map(function (tier) {
       var pool = CASES.filter(function (c) { return c.diff === tier; });
-      var order = shuffledOrder(pool.length, 7001 + tier * 101);
-      var idx = (((n - 1) % pool.length) + pool.length) % pool.length;
-      return pool[order[idx]];
+      var seed = 7001 + tier * 101;
+      var first = shuffledOrder(FIRST_SET, seed).map(function (i) { return pool[i]; });
+      if (n < EXPANDED_DAY) return first[mod(n - 1, FIRST_SET)];
+      var seen = first.slice(0, EXPANDED_DAY - 1);
+      var unseen = pool.filter(function (c) { return seen.indexOf(c) === -1; });
+      var order = shuffledOrder(unseen.length, seed + 1).map(function (i) { return unseen[i]; }).concat(seen);
+      return order[mod(n - EXPANDED_DAY, order.length)];
     });
   }
 

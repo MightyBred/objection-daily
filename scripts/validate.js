@@ -43,7 +43,8 @@ for (const c of CASES) {
 for (const [k, o] of Object.entries(OBJECTIONS)) {
   if (!o.label || !o.when) errors.push(`objection ${k}: needs label and when`);
 }
-if (perTier.some(n => n < 3)) errors.push(`each tier needs at least 3 cases, got ${perTier}`);
+// The daily rotation in app.js relies on the first 25 of each tier.
+if (perTier.some(n => n < 25)) errors.push(`each tier needs at least 25 cases, got ${perTier}`);
 
 console.log(`Cases: ${CASES.length} (easy ${perTier[0]}, medium ${perTier[1]}, hard ${perTier[2]})`);
 console.log('Answers:', answerCounts);
